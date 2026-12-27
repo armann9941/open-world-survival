@@ -1,0 +1,24 @@
+{
+  "weapons": [
+    {"item_id":"wooden_club","category":"melee","damage":18,"attack_speed":1.05,"attack_range":54,"durability":100,"stamina_cost":7,"heavy_multiplier":1.7,"charged_multiplier":2.35,"critical_chance":0.08,"critical_multiplier":1.7,"projectile_speed":0,"projectile_lifetime":0,"ammunition":null},
+    {"item_id":"stone_axe","category":"melee","damage":22,"attack_speed":0.82,"attack_range":58,"durability":100,"stamina_cost":9,"heavy_multiplier":1.7,"charged_multiplier":2.4,"critical_chance":0.09,"critical_multiplier":1.7,"projectile_speed":0,"projectile_lifetime":0,"ammunition":null},
+    {"item_id":"iron_axe","category":"melee","damage":34,"attack_speed":0.78,"attack_range":62,"durability":150,"stamina_cost":11,"heavy_multiplier":1.8,"charged_multiplier":2.5,"critical_chance":0.12,"critical_multiplier":1.8,"projectile_speed":0,"projectile_lifetime":0,"ammunition":null},
+    {"item_id":"basic_spear","category":"melee","damage":25,"attack_speed":1.0,"attack_range":86,"durability":100,"stamina_cost":8,"heavy_multiplier":1.6,"charged_multiplier":2.2,"critical_chance":0.1,"critical_multiplier":1.75,"projectile_speed":0,"projectile_lifetime":0,"ammunition":null},
+    {"item_id":"iron_sword","category":"melee","damage":32,"attack_speed":1.25,"attack_range":65,"durability":180,"stamina_cost":8,"heavy_multiplier":1.65,"charged_multiplier":2.3,"critical_chance":0.15,"critical_multiplier":1.8,"projectile_speed":0,"projectile_lifetime":0,"ammunition":null},
+    {"item_id":"heavy_hammer","category":"melee","damage":44,"attack_speed":0.58,"attack_range":62,"durability":190,"stamina_cost":15,"heavy_multiplier":1.8,"charged_multiplier":2.6,"critical_chance":0.08,"critical_multiplier":1.9,"projectile_speed":0,"projectile_lifetime":0,"ammunition":null},
+    {"item_id":"bow","category":"ranged","damage":24,"attack_speed":0.8,"attack_range":520,"durability":110,"stamina_cost":7,"heavy_multiplier":1.5,"charged_multiplier":2.0,"critical_chance":0.12,"critical_multiplier":1.8,"projectile_speed":460,"projectile_lifetime":1.25,"ammunition":"arrows"},
+    {"item_id":"improved_bow","category":"ranged","damage":34,"attack_speed":0.9,"attack_range":650,"durability":160,"stamina_cost":8,"heavy_multiplier":1.6,"charged_multiplier":2.15,"critical_chance":0.15,"critical_multiplier":1.85,"projectile_speed":560,"projectile_lifetime":1.35,"ammunition":"arrows"},
+    {"item_id":"crossbow","category":"ranged","damage":48,"attack_speed":0.48,"attack_range":720,"durability":220,"stamina_cost":10,"heavy_multiplier":1.4,"charged_multiplier":1.8,"critical_chance":0.18,"critical_multiplier":1.9,"projectile_speed":680,"projectile_lifetime":1.4,"ammunition":"arrows"}
+  ],
+  "armor": [
+    {"item_id":"woven_hood","durability":70,"damage_reduction":0.04},
+    {"item_id":"padded_vest","durability":110,"damage_reduction":0.09},
+    {"item_id":"fur_coat","durability":100,"damage_reduction":0.07},
+    {"item_id":"leather_hood","durability":120,"damage_reduction":0.08},
+    {"item_id":"leather_armor","durability":150,"damage_reduction":0.16},
+    {"item_id":"reinforced_helmet","durability":200,"damage_reduction":0.14},
+    {"item_id":"reinforced_armor","durability":240,"damage_reduction":0.24},
+    {"item_id":"iron_helmet","durability":300,"damage_reduction":0.22},
+    {"item_id":"iron_armor","durability":360,"damage_reduction":0.34}
+  ]
+}

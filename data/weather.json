@@ -1,0 +1,162 @@
+{
+  "transition_seconds": 16,
+  "weather": {
+    "clear": {
+      "label": "Clear",
+      "temperature_offset_c": 0,
+      "thirst_multiplier": 1.0,
+      "precipitation": "none",
+      "intensity": 0,
+      "wind_strength": 0.08,
+      "visibility": 1.0,
+      "cloudiness": 0.05,
+      "duration_min_seconds": 105,
+      "duration_max_seconds": 250
+    },
+    "cloudy": {
+      "label": "Cloudy",
+      "temperature_offset_c": -1,
+      "thirst_multiplier": 1.0,
+      "precipitation": "none",
+      "intensity": 0.35,
+      "wind_strength": 0.2,
+      "visibility": 0.94,
+      "cloudiness": 0.78,
+      "duration_min_seconds": 85,
+      "duration_max_seconds": 210
+    },
+    "light_rain": {
+      "label": "Light rain",
+      "temperature_offset_c": -2,
+      "thirst_multiplier": 0.88,
+      "precipitation": "rain",
+      "intensity": 0.42,
+      "wind_strength": 0.28,
+      "visibility": 0.82,
+      "cloudiness": 0.88,
+      "duration_min_seconds": 70,
+      "duration_max_seconds": 160
+    },
+    "heavy_rain": {
+      "label": "Heavy rain",
+      "temperature_offset_c": -4,
+      "thirst_multiplier": 0.76,
+      "precipitation": "rain",
+      "intensity": 0.8,
+      "wind_strength": 0.53,
+      "visibility": 0.68,
+      "cloudiness": 1.0,
+      "duration_min_seconds": 55,
+      "duration_max_seconds": 130
+    },
+    "thunderstorm": {
+      "label": "Thunderstorm",
+      "temperature_offset_c": -5,
+      "thirst_multiplier": 0.8,
+      "precipitation": "rain",
+      "intensity": 1.0,
+      "wind_strength": 0.78,
+      "visibility": 0.58,
+      "cloudiness": 1.0,
+      "duration_min_seconds": 45,
+      "duration_max_seconds": 105
+    },
+    "snowfall": {
+      "label": "Snowfall",
+      "temperature_offset_c": -7,
+      "thirst_multiplier": 0.9,
+      "precipitation": "snow",
+      "intensity": 0.62,
+      "wind_strength": 0.31,
+      "visibility": 0.76,
+      "cloudiness": 0.95,
+      "duration_min_seconds": 75,
+      "duration_max_seconds": 175
+    },
+    "blizzard": {
+      "label": "Blizzard",
+      "temperature_offset_c": -12,
+      "thirst_multiplier": 0.92,
+      "precipitation": "snow",
+      "intensity": 1.0,
+      "wind_strength": 1.0,
+      "visibility": 0.42,
+      "cloudiness": 1.0,
+      "duration_min_seconds": 45,
+      "duration_max_seconds": 110
+    },
+    "fog": {
+      "label": "Fog",
+      "temperature_offset_c": -2,
+      "thirst_multiplier": 0.94,
+      "precipitation": "fog",
+      "intensity": 0.68,
+      "wind_strength": 0.08,
+      "visibility": 0.5,
+      "cloudiness": 0.66,
+      "duration_min_seconds": 65,
+      "duration_max_seconds": 160
+    },
+    "sandstorm": {
+      "label": "Sandstorm",
+      "temperature_offset_c": 3,
+      "thirst_multiplier": 1.28,
+      "precipitation": "sand",
+      "intensity": 0.9,
+      "wind_strength": 0.95,
+      "visibility": 0.38,
+      "cloudiness": 0.3,
+      "duration_min_seconds": 45,
+      "duration_max_seconds": 100
+    }
+  },
+  "biome_weights": {
+    "forest": {
+      "clear": 22,
+      "cloudy": 21,
+      "light_rain": 22,
+      "heavy_rain": 12,
+      "thunderstorm": 8,
+      "fog": 15
+    },
+    "grassland": {
+      "clear": 35,
+      "cloudy": 21,
+      "light_rain": 17,
+      "heavy_rain": 10,
+      "thunderstorm": 12,
+      "fog": 5
+    },
+    "desert": {
+      "clear": 48,
+      "cloudy": 20,
+      "light_rain": 2,
+      "sandstorm": 30
+    },
+    "snow": {
+      "clear": 28,
+      "cloudy": 22,
+      "snowfall": 27,
+      "blizzard": 16,
+      "fog": 7
+    },
+    "mountain": {
+      "clear": 27,
+      "cloudy": 24,
+      "light_rain": 4,
+      "heavy_rain": 4,
+      "thunderstorm": 8,
+      "snowfall": 20,
+      "blizzard": 10,
+      "fog": 3
+    },
+    "swamp": {
+      "clear": 14,
+      "cloudy": 20,
+      "light_rain": 23,
+      "heavy_rain": 19,
+      "thunderstorm": 6,
+      "fog": 18
+    }
+  }
+}

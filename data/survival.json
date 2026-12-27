@@ -1,0 +1,20 @@
+{
+  "day_length_seconds": 600,
+  "time_speed": 1.0,
+  "hunger_drain_per_second": 0.06,
+  "thirst_drain_per_second": 0.11,
+  "starvation_damage_per_second": 0.8,
+  "dehydration_damage_per_second": 1.2,
+  "health_regeneration_per_second": 0.2,
+  "stamina_max": 100,
+  "sprint_stamina_per_second": 30,
+  "stamina_regeneration_per_second": 22,
+  "temperature_adjustment_per_second": 0.65,
+  "cold_damage_threshold_c": -5,
+  "heat_damage_threshold_c": 43,
+  "temperature_damage_per_degree": 0.08,
+  "respawn_delay_seconds": 3,
+  "sleep_hours": 8,
+  "sleep_hunger_cost_per_second": 0.06,
+  "sleep_thirst_cost_per_second": 0.11
+}

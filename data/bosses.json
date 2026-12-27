@@ -1,0 +1,55 @@
+{
+  "bosses": [
+    {
+      "id":"forest_guardian",
+      "name":"Forest Guardian",
+      "biome":"forest",
+      "health":520,
+      "speed":78,
+      "detection_range":760,
+      "reward":{"guardian_core":1,"hide":8,"bone":5},
+      "requires":[],
+      "color":[92,125,76],
+      "attacks":{
+        "slam":{"kind":"melee","damage":22,"range":86,"cooldown":2.4,"windup":0.8},
+        "shockwave":{"kind":"shockwave","damage":20,"range":180,"cooldown":5.2,"windup":1.1},
+        "summon":{"kind":"summon","damage":0,"range":145,"cooldown":15,"windup":1.0}
+      },
+      "phases":[["slam","shockwave"],["slam","shockwave","summon"]]
+    },
+    {
+      "id":"cave_beast",
+      "name":"Cave Beast",
+      "biome":"mountain",
+      "health":680,
+      "speed":92,
+      "detection_range":820,
+      "reward":{"cave_scale":2,"iron_ore":12,"bone":8},
+      "requires":[],
+      "color":[105,104,119],
+      "attacks":{
+        "crushing_blow":{"kind":"melee","damage":30,"range":92,"cooldown":2.8,"windup":0.95},
+        "charge":{"kind":"charge","damage":27,"range":130,"cooldown":4.5,"windup":0.8},
+        "ground_slam":{"kind":"shockwave","damage":24,"range":155,"cooldown":5.5,"windup":1.1}
+      },
+      "phases":[["crushing_blow","charge"],["crushing_blow","charge","ground_slam"]]
+    },
+    {
+      "id":"ancient_warden",
+      "name":"Ancient Warden",
+      "biome":"mountain",
+      "health":1050,
+      "speed":108,
+      "detection_range":920,
+      "reward":{"warden_shard":1,"rare_crystal":18,"iron_ingot":12},
+      "requires":["forest_guardian","cave_beast"],
+      "color":[124,87,143],
+      "attacks":{
+        "arcane_bolt":{"kind":"projectile","damage":23,"range":760,"cooldown":2.6,"windup":0.7},
+        "phase_burst":{"kind":"shockwave","damage":31,"range":225,"cooldown":5.2,"windup":1.15},
+        "warden_slam":{"kind":"melee","damage":38,"range":110,"cooldown":3.4,"windup":1.0}
+      },
+      "phases":[["arcane_bolt","warden_slam"],["arcane_bolt","phase_burst","warden_slam"],["arcane_bolt","phase_burst","arcane_bolt","warden_slam"]]
+    }
+  ]
+}
